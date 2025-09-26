@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issue",
+    "description": "User unable to login with correct credentials.",
+    "customer": "Tanvir",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-20 10:15:00"
+  },
+  {
+    "id": 2,
+    "title": "Password Reset",
+    "description": "Customer requested a password reset link.",
+    "customer": "Nusrat",
+    "priority": "Medium",
+    "status": "Resolved",
+    "createdAt": "2025-09-18 09:40:00"
+  },
+  {
+    "id": 3,
+    "title": "Page Not Loading",
+    "description": "Homepage fails to load on mobile.",
+    "customer": "Sumon",
+    "priority": "Critical",
+    "status": "In-Progress",
+    "createdAt": "2025-09-15 12:30:00"
+  },
+  {
+    "id": 4,
+    "title": "Payment Failure",
+    "description": "Transaction failed during checkout.",
+    "customer": "Jahanara",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2025-09-12 08:10:00"
+  },
+  {
+    "id": 5,
+    "title": "Mobile App Crash",
+    "description": "App crashes immediately after login.",
+    "customer": "Faruk",
+    "priority": "Low",
+    "status": "Closed",
+    "createdAt": "2025-09-10 14:55:00"
+  },
+  {
+    "id": 6,
+    "title": "Notification Delay",
+    "description": "Push notifications are delayed by 10 minutes.",
+    "customer": "Mitu",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-09-08 11:20:00"
+  },
+  {
+    "id": 7,
+    "title": "UI Alignment Bug",
+    "description": "Buttons are not aligned properly in desktop view.",
+    "customer": "Rafiq",
+    "priority": "Low",
+    "status": "Resolved",
+    "createdAt": "2025-09-05 16:45:00"
+  },
+  {
+    "id": 8,
+    "title": "Email Not Received",
+    "description": "User did not receive account activation email.",
+    "customer": "Fatema",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2025-09-03 19:05:00"
+  },
+  {
+    "id": 9,
+    "title": "Account Locked",
+    "description": "Account locked after multiple failed login attempts.",
+    "customer": "Hasan",
+    "priority": "Critical",
+    "status": "Closed",
+    "createdAt": "2025-09-02 07:15:00"
+  },
+  {
+    "id": 10,
+    "title": "Slow Performance",
+    "description": "System performance is very slow during peak hours.",
+    "customer": "Shabnam",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-08-31 10:40:00"
+  },
+  {
+    "id": 11,
+    "title": "Bug in Checkout",
+    "description": "Checkout page shows unexpected error.",
+    "customer": "Tariq",
+    "priority": "High",
+    "status": "Resolved",
+    "createdAt": "2025-08-29 13:50:00"
+  },
+  {
+    "id": 12,
+    "title": "Data Sync Issue",
+    "description": "Data not syncing across devices properly.",
+    "customer": "Rumi",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2025-08-28 15:30:00"
+  },
+  {
+    "id": 13,
+    "title": "Feature Request",
+    "description": "Customer requested dark mode feature.",
+    "customer": "Fahim",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2025-08-26 09:10:00"
+  },
+  {
+    "id": 14,
+    "title": "Security Alert",
+    "description": "Suspicious login attempt detected.",
+    "customer": "Nabila",
+    "priority": "Critical",
+    "status": "Closed",
+    "createdAt": "2025-08-25 21:25:00"
+  },
+  {
+    "id": 15,
+    "title": "Error 404",
+    "description": "Requested page returns 404 error.",
+    "customer": "Sajid",
+    "priority": "Low",
+    "status": "In-Progress",
+    "createdAt": "2025-08-22 18:00:00"
+  }
+]
