@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+.countbox-container{
+    @apply flex justify-between mt-10 
+}
